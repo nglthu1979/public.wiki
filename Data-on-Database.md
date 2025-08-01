@@ -11,6 +11,8 @@
 | song995 | I wanna be yours            | nyuo9-OjNNg |
 | song999 | Hello Vietnam               | NCPCoAtCqfc |
 | song111 | Day Tripper                 | 2IbPn5j2YKk |
+| song112 | Die With Smile              | zgaCZOQCpp8|
+
 
 
 # Note
@@ -19,11 +21,10 @@
 | noteID | songID  | noteLink         |
 | :------| :-----: | ---------------: |
 | n01    | song500 | doIwannaknow.JPG |
-| n01    | song500 | doIwannaknow.JPG |
-| n01    | song500 | doIwannaknow.JPG |
-| n01    | song500 | doIwannaknow.JPG |
-| n01    | song500 | doIwannaknow.JPG |
-| n01    | song500 | doIwannaknow.JPG |
+| n01    | bh01    | BeverlyHills.png | 
+| n01    | song111 | DayTripper.JPG   |
+| n01    | song500 | DieWithASmile.JPG |
+
 
 # Drum
 
