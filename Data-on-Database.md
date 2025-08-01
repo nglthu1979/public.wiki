@@ -13,6 +13,7 @@
 | song111 | Day Tripper                 | 2IbPn5j2YKk |
 | song112 | Die With Smile              | zgaCZOQCpp8|
 
+insert into song values('song111','Day Tripper', '2IbPn5j2YKk');
 
 
 # Note
