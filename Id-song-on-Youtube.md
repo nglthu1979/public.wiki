@@ -1,3 +1,4 @@
+Song
 
 | songID  | songName                    | url         |
 | :-------| :-------------------------: | ----------: |
@@ -12,3 +13,9 @@
 | song111 | Day Tripper                 | 2IbPn5j2YKk |
 
 
+Note
+
+
+| noteID | songID  | noteLink         |
+| :------| :-----: | ---------------: |
+| n01    | song500 | doIwannaknow.JPG |
