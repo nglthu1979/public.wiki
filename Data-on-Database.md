@@ -12,7 +12,7 @@
 | song999 | Hello Vietnam               | NCPCoAtCqfc |
 | song111 | Day Tripper                 | 2IbPn5j2YKk |
 | song112 | Die With Smile              | zgaCZOQCpp8|
-| song113 | Woman In Love               | hQLGCX8D-1Y|
+| song9999 | Woman In Love               | hQLGCX8D-1Y|
 
 insert into song values('song111','Day Tripper', '2IbPn5j2YKk');
 
@@ -52,6 +52,6 @@ insert into note values('n02','bh01','BeverlyHills.png'), ('n03', 'song111', 'Da
 | l02   | song9999 | womanInLoveFull.png  | 
 
 
-Create table lyric(lyricID varchar(20), songID varchar(20), lyricName varchar(100));
+create table lyric(lyricID varchar(20) primary key, songID varchar(20), lyricName varchar(100));
 insert into lyric values('l01', 'song500','doIwannaKnow_lyrics.png'), ('l02', 'song9999', 'womanInLoveFull.png')
  
