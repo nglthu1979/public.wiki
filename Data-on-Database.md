@@ -42,3 +42,15 @@ insert into note values('n02','bh01','BeverlyHills.png'), ('n03', 'song111', 'Da
 | :------| :---------: | -----: |------: |
 | d01    | Xxegkmgnx9Y | sxx    | nxx    |
 
+# Lyric
+
+| lyricID | songID    | lyricName 
+| :------| :---------: | -----: |
+| d01    | song500 | sxx    | 
+| d01    | Xxegkmgnx9Y | sxx    | 
+| d01    | Xxegkmgnx9Y | sxx    | 
+| d01    | Xxegkmgnx9Y | sxx    | 
+| d01    | Xxegkmgnx9Y | sxx    | 
+
+Create table Lyric(lyricID varchar(20), songID varchar(20), lyricName varchar(100));
+ 
