@@ -44,6 +44,12 @@ update note set mainNote='| Eb  Ab | Eb  Ab | B  Db | Gb | Db | B | Ab | Bb |' w
 
 //day tripper
 update note set mainNote='| E7(Got) %  %(take)  % | A7(Got) %  E(take) % | F#(day)  %(tripper)  %(one)  %(yeah) | A(so) Ab(long) C#(out)  B(out) |' where songID='song111';
+
+//Beverly Hills  bh01
+
+update note set mainNote='| F5  Bb5 | F5  Bb5 | F5 Bb5  |C5  E5 |' where songID='bh01';
+
+
 # Drum
 
 | drumID | drumLink    | songID | noteID |
