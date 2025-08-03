@@ -54,4 +54,10 @@ insert into note values('n02','bh01','BeverlyHills.png'), ('n03', 'song111', 'Da
 
 create table lyric(lyricID varchar(20) primary key, songID varchar(20), lyricName varchar(100));
 insert into lyric values('l01', 'song500','doIwannaKnow_lyrics.png'), ('l02', 'song9999', 'womanInLoveFull.png')
+//uploading
+
+insert into lyric values ('l03','bh01','uploading2.png'),('l04','song111','uploading2.png'),('l05','song112','uploading2.png'),('l06','song431','uploading2.png'),('l07','song406','uploading2.png'),('l08','song463','uploading2.png'),('l09','song644','uploading2.png'),('l10','song995','uploading2.png'),('l11','song999','uploading2.png');
  
+
+
+
