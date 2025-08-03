@@ -50,6 +50,9 @@ update note set mainNote='|(1)  A | A | D | D |(2) A | A | A| A |(3) C#m | C#m |
 
 //Always Remember Us this way song644
 
+//Millions Reason
+C | Am | F | C G|
+
 // Hello Vietnam song999
 # Drum
 
