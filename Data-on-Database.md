@@ -34,10 +34,10 @@ insert into note values('n02','bh01','BeverlyHills.png'), ('n03', 'song111', 'Da
 
 alter table note add column mainNote varchar(200);
 
-//woman in love
+//woman in love  song9999
 update note set mainNote='| Eb  Ab | Eb  Ab | B  Db | Gb | Db | B | Ab | Bb |' where songID='song9999';
 
-//day tripper
+//day tripper song111
 update note set mainNote='| E7(Got) %  %(take)  % | A7(Got) %  E(take) % | F#(day)  %(tripper)  %(one)  %(yeah) | A(so) Ab(long) C#(out)  B(out) |' where songID='song111';
 
 //Beverly Hills  bh01
