@@ -52,7 +52,7 @@ update note set mainNote='|(1)  A | A | D | D |(2) A | A | A| A |(3) C#m | C#m |
 
 //Millions Reason
 C | Am | F | C G|
-
+Chorus:  | F C | Am G|
 // Hello Vietnam song999
 # Drum
 
