@@ -44,6 +44,9 @@ update note set mainNote='| E7(Got) %  %(take)  % | A7(Got) %  E(take) % | F#(da
 
 update note set mainNote='| F5  Bb5 | F5  Bb5 | F5 Bb5  |C5  E5 |' where songID='bh01';
 
+// Die with A smile song112
+
+update note set mainNote='|(1)  A | A | D | D |(2) A | A | A| A |(3) C#m | C#m | F#m | F#m | (4) Bm | E | C#m | F#m|(5) Bm | E | A |D |' where songID='song112';
 
 # Drum
 
